@@ -26,6 +26,15 @@
     ];
   };
 
+  # Configuración global de Java para usar Java 8 en el sistema
+  programs.java = {
+    enable = true;
+    package = pkgs.jdk8;
+  };
+
+  # Si en algún momento necesitas paquetes que no sean libres (no aplica para OpenJDK 8, pero es buena práctica saberlo)
+  # nixpkgs.config.allowUnfree = true;
+
   # System packages
   environment.systemPackages = with pkgs; [
     tree
