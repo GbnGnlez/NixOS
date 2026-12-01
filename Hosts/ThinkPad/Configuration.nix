@@ -40,6 +40,7 @@
     tree
     wget
 
+    mediawriter
     android-tools
 
     google-chrome
